@@ -1,0 +1,21 @@
+﻿# Secrets — never commit your Google Places API key
+.env
+*.key
+secrets.*
+GOOGLE_PLACES_API_KEY*
+
+# Local data (your saved leads)
+leads.db
+leads.db-journal
+leads.db-wal
+leads.db-shm
+*.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Logs
+*.log
